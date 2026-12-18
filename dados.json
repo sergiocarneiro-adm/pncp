@@ -1,6 +1,6 @@
 {
-    "geradoEm": "2026-12-17T09:32:42.644805",
-    "totalRegistros": 16939,
+    "geradoEm": "2026-12-18T09:40:34.480553",
+    "totalRegistros": 16940,
     "stats": {
         "totalItens": 0,
         "valorTotalEstimado": 0,
@@ -389606,6 +389606,29 @@
             "processo": "1456/2026",
             "dataPublicacao": "Tue Dec 15 2026 23:59:25 GMT-0300 (Brasilia Standard Time)",
             "dataResultado": ""
+        },
+        {
+            "orgao": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+            "ano": 2026,
+            "compra": "3IL-175",
+            "modalidade": "Inexigibilidade",
+            "objeto": "Empresa ALLIANCE MED – SERVICOS MEDICOS LTDA, para prestação de serviços médicos especializados (CLINICA GERAL) conforme o edital de credenciamento CD- 002/2025, para atender às necessidades da Atenção Básica.",
+            "itemNo": 1,
+            "descricao": "206800009 MEDICO ESTRATEGIA SAUDE DA\r\nFAMILIA:MEDICO ESTRATEGIA DA SAUDE DA FAMILIA 40\r\nHORAS",
+            "quantidade": 12.0,
+            "unidade": "SER",
+            "valorUnitEstimado": 10200.0,
+            "valorTotalEstimado": 122400.0,
+            "vencedor": "ALLIANCE MED-SERVIÇOS MEDICOS LTDA (BARBARA DOS SANTOS MENDES)",
+            "cnpjVencedor": "40814666000106",
+            "valorUnitHomologado": 10200.0,
+            "valorTotalHomologado": 122400.0,
+            "qtdHomologada": 12.0,
+            "situacaoItem": "Homologado",
+            "linkPNCP": "https://pncp.gov.br/app/editais/13650403000128/2026/570",
+            "processo": "1186",
+            "dataPublicacao": "Thu Dec 17 2026 10:21:06 GMT-0300 (Brasilia Standard Time)",
+            "dataResultado": "Thu Dec 17 2026 00:00:00 GMT-0300 (Brasilia Standard Time)"
         }
     ]
 }
