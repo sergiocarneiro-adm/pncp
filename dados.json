@@ -1,6 +1,6 @@
 {
-    "geradoEm": "2026-12-25T10:29:06.982171",
-    "totalRegistros": 17064,
+    "geradoEm": "2026-12-30T10:58:24.806888",
+    "totalRegistros": 17065,
     "stats": {
         "totalItens": 0,
         "valorTotalEstimado": 0,
@@ -392480,6 +392480,29 @@
             "linkPNCP": "https://pncp.gov.br/app/editais/13650403000128/2026/573",
             "processo": "1457-2026",
             "dataPublicacao": "Thu Dec 24 2026 20:42:44 GMT-0300 (Brasilia Standard Time)",
+            "dataResultado": ""
+        },
+        {
+            "orgao": "MUNICIPIO DE TEIXEIRA DE FREITAS",
+            "ano": 2026,
+            "compra": "3-DLE-134",
+            "modalidade": "Dispensa",
+            "objeto": "Contratação de empresa especializada em fornecimento de AUDIÔMETRO CLÍNICO (material permanente), a fim de atender as demandas da Secretaria Municipal de Saúde, conforme condições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta, Termo de Referência e seus Anexos.",
+            "itemNo": 1,
+            "descricao": "Audiômetro clínico: para realização de audiometria tonal limiar, com pesquisa de limiar de via aérea e via óssea, com pesquisa de intensidades de 0 a 120 dB (nível de intensidade sonora), compreendendo as frequências de 125 a 8000 Hz para pesquisa de limiares via aérea e de 500 a 4000 Hz para pesquisa de via óssea, teste para audiometria vocal envolvendo as faixas de frequências de 500 a 2000 Hz, recursos para mascaramento contralateral com estímulo independente para cada orelha, na mesma faixa de frequência e intensidade para pesquisa de limiares para via aérea, 2 canais de saída independentes para cada orelha, com mesmo nível de intensidade e frequência para cada canal de saída, amplificador para realização de audiometria de campo livre, controle de frequência e intensidade sonora independentes para cada canal de saída, com fone auricular DD45 e vibrador ósseo B71, interface de operação para controle dos exames e registro dos resultados.",
+            "quantidade": 1.0,
+            "unidade": "UND",
+            "valorUnitEstimado": 27361.33,
+            "valorTotalEstimado": 27361.33,
+            "vencedor": "SEM RESULTADO",
+            "cnpjVencedor": "",
+            "valorUnitHomologado": 0,
+            "valorTotalHomologado": 0,
+            "qtdHomologada": 0,
+            "situacaoItem": "Em andamento",
+            "linkPNCP": "https://pncp.gov.br/app/editais/13650403000128/2026/574",
+            "processo": "1518/2026",
+            "dataPublicacao": "Tue Dec 29 2026 18:49:53 GMT-0300 (Brasilia Standard Time)",
             "dataResultado": ""
         }
     ]
